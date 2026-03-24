@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card">
+    <form action="/search" method="get">
+        <input name="q" value="{{ query or '' }}" placeholder="Search incidents">
+        <button type="submit">Search</button>
+    </form>
+</div>
+<table>
+    <tr>
+        <th>ID</th><th>Title</th><th>Severity</th><th>Status</th><th>Owner</th><th>Source IP</th><th>Created</th>
+    </tr>
+    {% for row in incidents %}
+    <tr>
+        <td><a href="/incident/{{ row.id }}">{{ row.id }}</a></td>
+        <td>{{ row.title }}</td>
+        <td>{{ row.severity }}</td>
+        <td>{{ row.status }}</td>
+        <td>{{ row.owner }}</td>
+        <td>{{ row.source_ip }}</td>
+        <td>{{ row.created_at }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

@@ -1,0 +1,2 @@
+Leadership approved monthly metrics export on the first business day only.
+Any ad hoc export requires ticket approval and director sign-off.

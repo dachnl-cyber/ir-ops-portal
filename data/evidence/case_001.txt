@@ -1,0 +1,6 @@
+Case 001: Finance mailbox triage
+- User: ava.mills
+- Alert source: Identity Provider
+- Observed IP: 185.231.54.19
+- Result: mailbox login success after MFA fatigue sequence
+- Initial action: password reset requested

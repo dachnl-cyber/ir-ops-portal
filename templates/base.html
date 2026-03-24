@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>IR Ops Portal</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 2rem; background: #f6f8fa; color: #222; }
+        header { margin-bottom: 1rem; }
+        nav a { margin-right: 1rem; }
+        table { border-collapse: collapse; width: 100%; background: white; }
+        th, td { border: 1px solid #ddd; padding: 0.5rem; text-align: left; }
+        .card { background: white; padding: 1rem; border: 1px solid #ddd; margin-bottom: 1rem; }
+        .error { color: #b00020; }
+        pre { white-space: pre-wrap; background: #111; color: #d7fbd3; padding: 1rem; }
+        input, button { padding: 0.5rem; }
+    </style>
+</head>
+<body>
+<header>
+    <h1>IR Ops Portal</h1>
+    {% if user %}
+    <nav>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/evidence/view?name=case_001.txt">Evidence</a>
+        <a href="/reports">Reports</a>
+        <a href="/logout">Logout</a>
+    </nav>
+    <p>Signed in as <strong>{{ user.username }}</strong> ({{ user.role }})</p>
+    {% endif %}
+</header>
+{% block content %}{% endblock %}
+</body>
+</html>

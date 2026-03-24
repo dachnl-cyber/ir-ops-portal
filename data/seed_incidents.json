@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Suspicious login to finance mailbox",
+    "severity": "high",
+    "status": "triage",
+    "owner": "analyst1",
+    "source_ip": "185.231.54.19",
+    "summary": "User reported an unexpected MFA push followed by a successful mailbox login from an unfamiliar ASN.",
+    "created_at": "2026-02-14T09:42:00"
+  },
+  {
+    "title": "Endpoint beaconing from workstation ENG-WS-044",
+    "severity": "critical",
+    "status": "containment",
+    "owner": "analyst2",
+    "source_ip": "10.14.22.44",
+    "summary": "EDR telemetry shows repeated outbound connections to a low-reputation host every 15 minutes.",
+    "created_at": "2026-02-17T14:08:00"
+  },
+  {
+    "title": "Unapproved incident export from admin portal",
+    "severity": "medium",
+    "status": "investigating",
+    "owner": "opslead",
+    "source_ip": "10.20.8.11",
+    "summary": "A full incident export appears to have been requested outside the normal approval window.",
+    "created_at": "2026-02-21T08:01:00"
+  }
+]

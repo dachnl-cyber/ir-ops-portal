@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card">
+    <h2>Operations Report</h2>
+    <p><strong>Total audit events:</strong> {{ report.event_count }}</p>
+    <h3>Top actions</h3>
+    <ul>
+        {% for action, count in report.top_actions.items() %}
+        <li>{{ action }} — {{ count }}</li>
+        {% endfor %}
+    </ul>
+</div>
+{% endblock %}

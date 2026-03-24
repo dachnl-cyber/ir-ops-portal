@@ -1,0 +1,6 @@
+Case 002: Endpoint beaconing
+- Hostname: ENG-WS-044
+- User: tbrooks
+- Outbound destination: 203.0.113.77:443
+- Interval: 15m
+- Recommended action: isolate host and preserve memory image

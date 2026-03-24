@@ -1,0 +1,12 @@
+# timestamp|actor|action|target|src_ip
+2026-02-21T07:59:10|opslead|login|/login|10.20.8.11
+2026-02-21T08:00:03|opslead|view|/dashboard|10.20.8.11
+2026-02-21T08:00:41|opslead|view|/reports|10.20.8.11
+2026-02-21T08:01:04|opslead|export|/admin/export|10.20.8.11
+2026-02-21T08:13:54|analyst1|login|/login|10.20.8.31
+2026-02-21T08:14:12|analyst1|view|/incident/1|10.20.8.31
+2026-02-21T08:15:07|analyst1|search|/search?q=finance|10.20.8.31
+2026-02-21T08:17:19|unknown|view|/admin/export|10.20.8.88
+2026-02-21T08:17:20|unknown|view|/reports|10.20.8.88
+2026-02-21T08:21:11|analyst2|login|/login|10.20.8.44
+2026-02-21T08:23:02|analyst2|view|/incident/2|10.20.8.44
