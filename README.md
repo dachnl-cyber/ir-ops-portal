@@ -1,4 +1,5 @@
 # IR Ops Portal
+This is intentionally vulnerable
 
 IR Ops Portal is a lightweight internal web application for managing security incidents, collecting analyst notes, triaging indicators, and generating operational reports.
 
